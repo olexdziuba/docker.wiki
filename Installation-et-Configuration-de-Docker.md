@@ -25,29 +25,27 @@ Cette page guide à travers les étapes nécessaires pour installer et configure
 
 Les commandes varient selon la distribution Linux. Voici un exemple pour Ubuntu :
 
-```bash
-sudo apt-get update
-sudo apt-get install docker-ce docker-ce-cli containerd.io
+`sudo apt-get update`
+`sudo apt-get install docker-ce docker-ce-cli containerd.io`
 
 ## Configuration Post-Installation
 
 Utilisateurs Non-root : Pour exécuter Docker sans sudo, ajoutez votre utilisateur au groupe Docker :
 
-```bash
-sudo usermod -aG docker votre_utilisateur
+`sudo usermod -aG docker votre_utilisateur`
 
 Démarrage Automatique de Docker : Assurez-vous que Docker démarre avec votre système :
 
-```bash
-sudo systemctl enable docker
+
+`sudo systemctl enable docker`
 
 ## Vérification de l'Installation
 
 Vérifiez que Docker est correctement installé et fonctionne :
 
-```bash
-docker --version
-docker run hello-world
+
+`docker --version`
+`docker run hello-world`
 
 
 
