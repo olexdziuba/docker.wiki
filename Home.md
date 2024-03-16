@@ -1,5 +1,5 @@
 # Bienvenue sur le Guide d'Utilisation Docker
-## ### Qu'est-ce que Docker ?
+## Qu'est-ce que Docker ?
 Docker est une plateforme de conteneurisation qui permet de développer, déployer et exécuter des applications dans des conteneurs. Les conteneurs permettent à une application de s’exécuter dans un environnement isolé, garantissant ainsi que l’application fonctionne de manière uniforme dans n'importe quel environnement de déploiement.
 
 ## Pourquoi Utiliser Docker ?
