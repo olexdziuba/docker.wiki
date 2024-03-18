@@ -35,7 +35,7 @@ Vous êtes maintenant prêt à utiliser l'image téléchargée pour créer et la
 
 `docker image prune`
 
-**Documentation Officielle : **Pour plus d'informations sur les images Docker et Docker Hub, consultez la documentation officielle.
+**Documentation Officielle** : Pour plus d'informations sur les images Docker et Docker Hub, consultez [la documentation officielle](https://docs.docker.com/get-started/overview/).
 
 En suivant ces étapes, vous serez capable de télécharger efficacement des images depuis Docker Hub pour les utiliser dans vos projets Docker.
 
