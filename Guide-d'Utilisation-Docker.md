@@ -11,8 +11,48 @@ Ce guide est conçu pour les développeurs, les administrateurs système et tout
 
 # Menu
 
-**[Installation et Configuration](https://github.com/olexdziuba/docker/wiki/Installation-et-Configuration-de-Docker) :** Commencez par installer Docker sur votre système et configurez-le pour vos besoins.
+### **[Installation et Configuration](https://github.com/olexdziuba/docker/wiki/Installation-et-Configuration-de-Docker) ** 
 
-Travailler avec les images Docker
+### Travailler avec les images Docker
+* Téléchargement d'images depuis Docker Hub
+* Création de vos propres images avec Dockerfile
+* Gestion des images (affichage, suppression)
+* Travailler avec les conteneurs
+
+### Travailler avec les containers
+* Création et lancement de conteneurs
+* Interaction avec les conteneurs en cours d'exécution
+* Surveillance de l'état des conteneurs
+* Arrêt, suppression et gestion des conteneurs
+* Réseaux dans Docker
+
+### Travailler avec le réseau dans Docker
+* Fondamentaux de la communication réseau dans Docker
+* Création et gestion de réseaux
+* Connexion des conteneurs à un réseau
+* Volumes et stockage de données
+
+### Travailler avec des volumes dans Docker
+* Aperçu des volumes dans Docker
+* Création et utilisation de volumes pour le stockage de données
+* Gestion des volumes
+* Docker Compose
+
+### Docker Compose
+* Introduction à Docker Compose
+* Description et lancement d'applications multi-conteneurs
+* Gestion de projets Docker Compose
+* Conseils et meilleures pratiques
+
+### La création d'images et la gestion des conteneurs
+* Meilleures pratiques pour la création d'images et la gestion des conteneurs
+* Optimisation de l'utilisation des ressources
+* Sécurisation des conteneurs Docker
+* Résolution de problèmes
+
+### Les problèmes 
+* Problèmes courants et leurs solutions
+* Collecte d'informations pour le diagnostic de problèmes
+* Ressources pour le support et la communauté
 
 Nous espérons que ce guide vous aidera à tirer le meilleur parti de Docker. Plongeons-nous dans le monde fascinant de la conteneurisation !
