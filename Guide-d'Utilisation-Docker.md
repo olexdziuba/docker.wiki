@@ -10,7 +10,7 @@ Comment Utiliser ce Guide ?
 Ce guide est conçu pour les développeurs, les administrateurs système et toute personne intéressée par Docker, que vous soyez débutant ou déjà familier avec la plateforme. Voici comment naviguer dans ce guide :
 
 
-**Installation et Configuration :** Commencez par installer Docker sur votre système et configurez-le pour vos besoins.
+**[Installation et Configuration](https://github.com/olexdziuba/docker/wiki/Installation-et-Configuration-de-Docker) :** Commencez par installer Docker sur votre système et configurez-le pour vos besoins.
 
 **Principes de Base :** Découvrez les concepts fondamentaux de Docker, tels que les images, les conteneurs, les Dockerfiles, et plus encore.
 Travailler avec des Conteneurs : Apprenez à créer, exécuter, gérer et déployer des conteneurs Docker.
