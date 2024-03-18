@@ -39,4 +39,5 @@ Vous êtes maintenant prêt à utiliser l'image téléchargée pour créer et la
 
 En suivant ces étapes, vous serez capable de télécharger efficacement des images depuis Docker Hub pour les utiliser dans vos projets Docker.
 
+Retour à la [page principale.](https://github.com/olexdziuba/docker/wiki)
 
