@@ -11,7 +11,7 @@ Ce guide est conçu pour les développeurs, les administrateurs système et tout
 
 # Menu
 
-### **[Installation et Configuration](https://github.com/olexdziuba/docker/wiki/Installation-et-Configuration-de-Docker) ** 
+### [Installation et Configuration](https://github.com/olexdziuba/docker/wiki/Installation-et-Configuration-de-Docker)
 
 ### Travailler avec les images Docker
 * Téléchargement d'images depuis Docker Hub
